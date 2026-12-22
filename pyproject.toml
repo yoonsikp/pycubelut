@@ -18,7 +18,7 @@ keywords = [
 python = "^3.5"
 colour-science = "^0.3"
 scipy = "^1.4"
-pillow = "^6.2"
+pillow = ">=6.2,<8.0"
 numpy = "^1.18"
 
 [tool.poetry.dev-dependencies]
